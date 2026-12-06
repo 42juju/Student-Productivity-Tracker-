@@ -1,1 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Student Productivity Tracker</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class ="container">
+            <h1>My Productivity Tracker</h1>
+            <p>Organize your daily study goals!</p>
 
+            <h2> My Tasks</h2>
+
+            <div class="task-input">
+                <input type="text" 
+                       id="taskInput"
+                       placeholder="Enter a new task..."
+                >
+                
+                <button onclick="addTask()">Add Task</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <h2>Daily Progress</h2>
+            <p id="progress">0% completed</p>
+
+            <button onclick="showMessage()">Complete my day</button>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
