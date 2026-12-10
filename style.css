@@ -36,3 +36,28 @@ button {
     background: white;
     color: rgb(23, 94, 201);
 }
+botton:hover{
+    background: blue;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+li span{
+    flex: 1;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: gray;
+}
+
+#progress{
+    font-weight: bold;
+    color: green;
+}
